@@ -1,10 +1,19 @@
 ## Installation
 
-To install the package locally and start building phar, run the following code:
+To install the package locally and start building PHAR, run the following code:
 
 ```bash
-composer install --prefer-dist
-composer bin box require --dev humbug/box
+composer install
+composer bin box install
+```
+
+### Updating Dependencies
+
+To update the package locally, run the following code:
+
+```bash
+composer update
+composer bin box update
 ```
 
 ## Compiling PHAR
